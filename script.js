@@ -16,22 +16,22 @@ const products = [
     image: "media/pot.jpg",
     imageWebp: "media/pot.webp"
   },
-  {
-    id: 3,
-    name: "Набор кухонных полотенец",
-    description: "100% хлопок, 4 шт. в упаковке.",
-    price: 590,
-    image: "media/towels.jpg", // можно заменить на другое изображение
-    imageWebp: "media/towels.webp"
-  },
-  {
-    id: 4,
-    name: "Набор кухонных полотенец",
-    description: "100% хлопок, 4 шт. в упаковке.",
-    price: 590,
-    image: "media/towels.jpg", // можно заменить на другое изображение
-    imageWebp: "media/towels.webp"
-  }
+{
+  id: 3,
+  name: "Набор кухонных полотенец",
+  description: "100% хлопок, 4 шт. в упаковке.",
+  price: 590,
+  image: "media/towels.jpg",
+  imageWebp: "media/towels.webp"
+},
+{
+  id: 4,
+  name: "Керамическая кружка",
+  description: "Объём 350 мл, приятный мятный оттенок.",
+  price: 490,
+  image: "media/mug.jpg",
+  imageWebp: "media/mug.webp"
+}
 ];
 
 // Состояние корзины
